@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
+</head>
+<body>
+    <main>
+        <h1>Room Booking Form</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Guest Information</legend><br>
+                <label for="text">Guesg Name:</label>
+                <input type="text" name="text" id="text">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email"><br><br>
+                 <label for="tel">Phone Number:</label>
+                 <input type="number" name="number" id="tel">
+                 <br><br>
+                 <label for="date">Check-in date:</label>
+                 <input type="date" name="date" id="date"><br><br>
+                 <label for="date">Check-out Date: </label>
+                 <input type="date " name="date" id="date"><br><br>
+                 <label for="number">Numberof guest:</label>
+                 <input type="number" minimum="1" maximum="6" id="number"><br><br>
+                 <label for="type">Room Type:</label>
+                 <select name="Type" id="type">
+                 <option value="">--select type--</option>
+                 <option value="ac">AC</option>
+                 <option value="non-ac">Non-AC</option></select><br><br>
+                 
+            </fieldset><br>
+            <fieldset>
+                <legend>Room Preference</legend><br>
+                <label for="food">Breakfast:</label>
+                <input type="food" name="fodd" id="food" required><br><br>
+                <label for="number">Extra Bed:</label>
+                <input type="number" name="number" minimum="1" maximum="2" id="number"><br><br>
+                <label for="Request">Special Request:</label>
+                <textarea name="Request" id="Request" rows="2" cols="20" required></textarea>
+            </fieldset><br>
+            <fieldset>
+                <legend>ID Proof Type</legend><br>
+                <label for="upload">Upload Id Proof</label>
+                <input type="file" name="upload" id="upload" required><br><br>
+                <legend>Payment method</legend><br>
+                <label for="text">Payment:</label>
+                <select name="text" id="text">
+                    <option value="">--select payment method--</option>
+                    <option value="upi">UPI</option>
+                    <option value="credit card">Credit Card</option>
+                    <option value="debit card">Debit Card</option>
+                    <option value="net banking">Net Banking</option>
+                    <option value="cash">CAsh</option>
+                </select>
+            </fieldset><br><br>
+            <input type="checkbox" name="term" id="term">
+            <label for="term"> Accept term & Condition</label>
+            <br><br>
+            <button type="submit">Submit</button>
+            <br><br>
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+</body>
+</html>

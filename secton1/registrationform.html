@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Regitration Form</title>
+</head>
+<body>
+    <form><hr>
+        <label for="Text">Name</label>
+        <input type="text" name="text" id="text"><br>
+        <label for="Email">Email</label>
+        <input type="email" name="email" id="emai"><br>
+        <label for="password">password</label>
+        <input type="text" name="password" id="password"><br>
+        <label for="phone">phone</label>
+        <input type="text" name="number" id="number"><br>
+        <label for="address">Address</label>
+        <textarea name="address" rows="2" cols="10"></textarea><br>
+        <label for="gender">gender</label>
+        <input type="radio" name="gender" value="male"   >male
+        <input type="radio" name="gender" value="female">female<br>
+        <label for="city">city</label>
+        <select>
+            <option value="">--select city--</option>
+            <option value="gorakhpur">gorakhpur</option>
+            <option value="Lucknow">Lucknow</option>
+            <option value="Kanpur">Kanpur</option>
+            <option value="delhi">delhi</option>
+        </select><br>
+         <fieldset>
+            <legend>Personal Details</legend>
+            Name: <input type="text">
+            email: <input type="email">
+         </fieldset><br>
+         <label for="city">City:</label>
+         <input list="Cities" name="city">
+         <datalist id="Cities">
+            <option value="delhi">Delhi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="Lucknow">Lucknow</option>
+
+         </datalist><br>
+         <button type="submit">register</button>
+
+    </form>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+    <hr>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+            <label for="fathername">Father's Name:</label><br>
+            <input type="text" id="fathername" name="fathername" required><br><br>
+
+            <label for="mothername">Mother's Name:</label><br>
+            <input type="text" id="mothername" name="mothername" required><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Contact Details</legend>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Mobile Number:</label><br>
+            <input type="tel" id="phone" name="phone" maxlength="10" required><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Details</legend>
+
+            <label for="course">Course:</label><br>
+            <select id="course" name="course">
+                <option value="">--Select Course--</option>
+                <option>BCA</option>
+                <option>B.Tech</option>
+                <option>B.Sc</option>
+                <option>B.Com</option>
+                <option>BA</option>
+            </select>
+
+            <br><br>
+
+            <label for="year">Year:</label><br>
+            <select id="year" name="year">
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>Final Year</option>
+            </select>
+
+            <br><br>
+
+            <label for="city">City:</label><br>
+            <input list="cities" id="city" name="city">
+
+            <datalist id="cities">
+                <option value="Lucknow">
+                <option value="Gorakhpur">
+                <option value="Kanpur">
+                <option value="Varanasi">
+                <option value="Delhi">
+            </datalist>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Documents</legend>
+
+            <label for="photo">Upload Passport Size Photo:</label><br>
+            <input type="file" id="photo" name="photo"><br><br>
+
+            <label for="marksheet">Upload Marksheet:</label><br>
+            <input type="file" id="marksheet" name="marksheet">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Hobbies</legend>
+
+            <input type="checkbox" id="reading" name="hobby" value="Reading">
+            <label for="reading">Reading</label>
+
+            <input type="checkbox" id="sports" name="hobby" value="Sports">
+            <label for="sports">Sports</label>
+
+            <input type="checkbox" id="music" name="hobby" value="Music">
+            <label for="music">Music</label>
+
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" id="terms" required>
+        <label for="terms">
+            I agree to the Terms and Conditions
+        </label>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
