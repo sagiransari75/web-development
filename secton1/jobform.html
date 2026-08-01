@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+
+</head>
+<body>
+    <main>
+        <h1>Job Application</h1>
+        <form action="#" method="post">
+        <section>
+           <fieldset>
+            <legend>Personal Information</legend><br>
+             <label for="name">Full Name</label>
+            <input type="text" name="name" id="name" required><br><br>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required><br><br>
+            <label for="phone">Mobile Number</label>
+            <input type="tel" name="phone" id="phone" maxlength="10" required><br><br>
+            <label for="dob">Date of Birth</label>
+            <input type="date" name="dob" id="dob"required> <br><br>
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" id="gender" value="male">Male
+            <input type="radio" name="gender" id="gender" value="female"> Female
+            <input type="radio" name="gender" id="gender" value="other"> Other
+           </fieldset>
+
+        </section>
+        <section>
+            <fieldset>
+                <legend> Full Address</legend><br>
+                <label for="Address">Address</label>
+                <input type="text" name="Address" id="Address" cols="40" rows="2" required><br><br>
+                <label for="city">City</label>
+                <select name="city" id="city">
+                    <option value="">--select city--</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="kanpur">Kanpur</option>
+                    <option value="lucknow">lucknow</option>
+                </select><br><br>
+                    <label for="state">State</label>
+                    <input type="text" name="state" id="state"required> <br><br>
+                    <label for="pin">Pin Code</label>
+                    <input type="number" name="Pin" id="pin"required>
+                
+            </fieldset>
+        </section>
+        <section>
+            <fieldset><legend>Education</legend><br>
+                <label for="qualification">Highest Qualification</label>
+                <select name="qualification" id="qualification"><br> <br>
+                    <option value="">--select Qualification--</option>
+                    <option value="12th">12th</option>
+                    <option value="graduation">Graduation</option>
+                    <option value="p.graduation">P.Graduation</option>
+                    <option value="iti">ITI</option>
+                </select><br><br>
+                <label for="college">College</label>
+                <input type="text" name="college" id="college" required> <br> <br>
+                <label for="passing">Passing Year</label>
+                <input type="date" name="passing" id="passing"><br><br>
+                <label for="percentage">Percentage</label>
+                <input type="number" name="percentage" id="percentage" required>
+            </fieldset>
+        </section>
+        <section>
+            <h2>Skill</h2>
+            <ul>
+                <li>HTML</li>
+                <LI>CSS</LI>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Other Skill</li>
+            </ul>
+
+        </section>
+        <section>
+            <fieldset>
+                <legend>Experiance</legend><br>
+                <label for="role">Role</label>
+                <input type="text" name="role" id="role" required><br><br>
+                <label for="comapany">Company Name</label>
+                <input type="text" name="comapany" id="Company" required><br><br>
+                <label for="experiance">Experiance</label>
+                <input type="number" name="experiance" id="experiance" min="0" max="20" required><br><br>
+                <label for="previous">Previous Role</label>
+                <input type="text" name="previous" id="previous" required>
+
+            </fieldset>
+        </section>
+        <section>
+            <fieldset>
+                <legend>Job Details</legend><br>
+                <label for="position">Position</label>
+                <input type="text" name="position" id="position"><br><br>
+                <label for="depart">Department</label>
+                <input type="text" name="depart" id="depart"><br><br>
+                <label for="salary">Expacted Salary</label>
+                <input type="number" name="salary" id="salary"><br><br>
+                <label for="join">Joining Date</label>
+                <input type="date" name="join" id="join">
+
+            </fieldset>
+        </section>
+        <section>
+            
+            <fieldset>
+            <legend>Dacuments</legend><br>
+            <label for="resume">Resume</label>
+            <input type="file" name="resume" id="resume"><br><br>
+            <label for="photo">Passport Size Photo</label>
+            <input type="file" name="Photo" id="photo"><br><br>
+            <label for="proof">ID Proof</label>
+            <input type="file" name="proof" id="proof">
+            </fieldset>
+        </section>
+        <section>
+            <fieldset>
+                <legend>Aditional Information'</legend><br>
+                <label for="letter">Cover Letter</label>
+                <input type="file" name="letter" id="letter"><br><br>
+                <label for="prortfolio">Portfolio URL</label>
+                <input type="url" name="Portfolio" id="Portfolio">
+
+            </fieldset>
+        </section>
+        <input type="checkbox" name="terms" id="terms">
+        <label for="terms"> I am accept term $ condition</label><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        </form>
+    </main>
+    
+</body>
+</html>
