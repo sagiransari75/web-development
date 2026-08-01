@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flite Ticket Book</title>
+</head>
+<body>
+    <main>
+        <h1>Flite Ticket Book</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Passenger Information</legend><br>
+                <label for="text">Passenger name:</label>
+                <input type="text" name="text" id="text" placeholder="enter tour name"><br><br>
+                <label for="age">Age:</label>
+                <input type="number" name="number" id="age"><br><br>
+                <label for="gender">Gender:</label>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female:</label>
+                <input type="radio" name="gender" id="other" value="other">
+                <label for="other">Other</label><br><br>
+                <label for="phone">Mobile Number</label>
+                <input type="tel" name="phone" id="phone" max="10" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" required><br><br>
+                <label for="aadhar">Aadhar Number:</label>
+                <input type="number" name="aadhar" id="aadhar" required><br><br>
+                <label for="upload">Upload Aadhar Card</label>
+                <input type="file" name="upload" id="upload" required>
+            </fieldset><br>
+            <fieldset>
+                <legend>Journey details</legend><br>
+                <label for="From">Frome Station:</label>
+                <input type="text" name="From" id="From" required><br><br>
+                <label for="to"> To Station:</label>
+                <input type="text" name="to" id="to" required><br><br>
+                <label for="date">Journey Date:</label>
+                <input type="date" name="date" id="date" required><br><br>
+                <label for="time"> Journey Time:</label>
+                <input type="time" name="time" id="time"required> <br><br>
+                <label for="class">Class Name:</label>
+                <select name="class" id="class">
+                    <option value="">-- select class--</option>
+                    <option value="a1">A1</option>
+                    <option value="iconomic">iconomic</option>
+                </select><br><br>
+                <label for="Passenger">Number of Passenger:</label>
+                <input type="number" name="Passenger" id="Passenger" min="1" max="5" required><br>
+            </fieldset><br>
+            <fieldset>
+                <label for="food">Food Preference:</label>
+                <select name="food" id="food">
+                    <option value="">--select food--</option>
+                    <option value="Veg">Veg</option>
+                    <option value="Non-Veg">Non-Veg</option>
+                    <option value="no meal">No meal</option>
+                </select>
+            </fieldset><br>
+            <fieldset>
+                <legend>Payment Method</legend><br>
+                <label for="Payment">Payment:</label>
+                <select name="Payment" id="Payment">
+                    <option value="">-- select payment method</option>
+                    <option value="UPI">UPI</option>
+                    <option value="credit Card">Credit Card</option>
+                    <option value="debit Card">Debit Card</option>
+                    <option value="net bankinf">Net Banking</option>
+
+                </select>
+            </fieldset><br>
+            <fieldset>
+                <label for="Request">Spcial Request:</label>
+                <textarea name="text" id="Request" col="20" rows="2"></textarea><br><br>
+                <input type="checkbox" name="term" id="term">
+                <label for="term">I Accept term & condition</label><br>
+
+            </fieldset><br>
+            <button type="submit">Submit</button><br><br>
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+    
+</body>
+</html>
